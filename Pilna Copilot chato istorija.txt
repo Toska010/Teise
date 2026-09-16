@@ -1,0 +1,236 @@
+
+You said:
+ar gali sugeneruoti vaizdą kuris lengvai ir aiškiai atvaizduotu teisės šaltinių hierarchija?
+Copilot said:
+Taip. Tokiai temai geriausiai tinka hierarchinė piramidė, nes ji iš karto parodo teisės šaltinių pavaldumą.
+
+Galėtum sugeneruoti vaizdą pagal šį aprašymą:
+
+Pavadinimas: „Lietuvos teisės šaltinių hierarchija“
+
+Piramidės lygiai (iš viršaus į apačią):
+
+🔺 Lietuvos Respublikos Konstitucija
+
+⬇️
+
+Tarptautinės sutartys
+
+⬇️
+
+Konstituciniai įstatymai
+
+⬇️
+
+Paprastieji įstatymai
+
+⬇️
+
+Poįstatyminiai aktai
+
+Vyriausybės nutarimai
+Prezidento dekretai
+Ministerijų įsakymai
+Savivaldybių teisės aktai
+⬇️
+
+Papildomi teisės šaltiniai
+
+Teisinis paprotys
+Teismo precedentas
+Teisės doktrina
+Teisės principai
+Vizualiniai patarimai
+Viršuje naudok tamsiai mėlyną spalvą (didžiausia teisinė galia).
+Kiekvieną žemesnį lygį daryk šviesesnį.
+Šalia užrašyk: „Aukštesnės galios teisės aktas turi pirmenybę prieš žemesnės galios teisės aktą.“
+Paskutiniam lygiui (papildomi šaltiniai) galima naudoti kitokią spalvą, pvz., šviesiai pilką, kad matytųsi, jog jie nėra pagrindiniai teisės šaltiniai.
+Tokia schema PPT skaidrėje atrodo tvarkingai ir atitinka tavo pateiktą medžiagą be turinio keitimo.
+
+
+
+
+
+You said:
+Sugeneruok piramidės vaizdą
+Copilot said:
+Generated image
+
+
+
+Sugeneravau piramidės vaizdą pagal tavo pateiktą medžiagą. Atkreipk dėmesį, kad AI sugeneruotame paveiksle gali pasitaikyti teksto netikslumų ar rašybos klaidų, todėl prieš dedant į PPT rekomenduoju tekstą patikrinti ir, jei reikia, pataisyti.
+
+
+
+
+
+You said:
+ar gali sugeneruoti dar viena vaizdą kur nebūtu papildomos informacijos paaiškinančios teisės šaltinių, tiesiog pavadinimas ir pozicija
+Copilot said:
+Generated image
+
+
+
+Sugeneravau paprastesnę versiją, kurioje pateikti tik teisės šaltinių pavadinimai ir jų vieta hierarchijoje, be papildomų paaiškinimų. Vis dėlto, kaip ir su bet kuriuo AI generuotu paveikslu, rekomenduoju dar kartą patikrinti teksto tikslumą prieš naudojant pristatyme.
+
+
+
+
+
+You said:
+atrodo truputi nuobodžiai, gal gali pridėti truputi vaizdinės medžiagos kad atrodytu gražiau (tik nepridėk daugiau teksto)
+Copilot said:
+Generated image
+
+
+
+
+
+
+
+You said:
+ačiū, šitas manau tiks puikiai
+Copilot said:
+Prašom! 😊
+
+Iš tavo pateiktos medžiagos matosi, kad dėstytojas greičiausiai tikisi būtent teisės šaltinių hierarchijos, todėl piramidė bus ir vizualiai patraukli, ir teisiškai tiksli.
+
+Dar vienas nedidelis patarimas pristatymui: kai rodysi piramidę, gali pabrėžti vieną pagrindinę mintį:
+
+„Kuo aukščiau hierarchijoje yra teisės šaltinis, tuo didesnę teisinę galią jis turi. Žemesnės galios teisės aktai negali prieštarauti aukštesnės galios teisės aktams.“
+
+Tai dažnai yra svarbiausia idėja, kurią dėstytojai nori išgirsti kalbant apie teisės šaltinių sistemą.
+
+Sėkmės su PPT! Atrodo, kad turi gerą ir gana tikslų teorinį pagrindą, todėl beliks viską tvarkingai ir vaizdžiai pateikti. 📚⚖️
+
+
+
+
+
+You said:
+dabar būtu gerai jei su pateikta informacija sugeneruotum ppt planą nuo dešimties iki dvidešimties skaidrių. Nesuspausk informacijos kur jos yra daug į vieną skaidrę, pasistenk nepridėti savo informacijos kurios nepateikiau, o jei ką pridėsi pats būtinai tą teksto dalį atskirk kabutese ir prirašyk kad tavo pateikta.
+Copilot said:
+Žinoma. Remsiuosi tik tavo pateikta medžiaga. Nieko papildomai neįtrauksiu, išskyrus kelias technines skaidres (titulinę, išvadas, klausimus), kurios reikalingos pristatymo struktūrai. Jei kur nors pateiksiu savo siūlomą tekstą, jis bus pažymėtas kaip „mano pasiūlymas“.
+
+PPT planas (14 skaidrių)
+1 skaidrė. Titulinė
+Teisės šaltiniai (pagrindiniai, papildomi) ir jų hierarchinė sistema
+
+Vardas, pavardė
+Klasė / grupė
+Data
+2 skaidrė. Kas yra teisės šaltinis?
+Teisės šaltinis – tai oficialus valstybės dokumentas (įstatymas, poįstatyminis aktas), kuriame įtvirtintos teisės normos įgauna formalų apibrėžtumą ir visuotinio privalomumo pobūdį.
+
+Taip pat galima paminėti:
+
+Tam, kad teisės norma taptų visuotinai privaloma, turi būti atitinkamai išreikšta ir suformuluota.
+Teisės normos išraiškos forma yra vadinama teisės šaltiniu.
+3 skaidrė. Teisės šaltinių skirstymas
+Kadangi ne visi teisės šaltiniai turi vienodą teisinę galią, pripažįstama teisės šaltinių hierarchija.
+
+Visi teisės šaltiniai skirstomi į:
+
+Pagrindinius teisės šaltinius.
+Papildomus teisės šaltinius.
+4 skaidrė. Teisės šaltinių hierarchija
+Šioje skaidrėje siūlyčiau dėti tik piramidę arba schemą.
+
+Viršuje:
+
+Lietuvos Respublikos Konstitucija
+Toliau:
+
+Tarptautinės sutartys
+Konstituciniai įstatymai
+Paprastieji įstatymai
+Poįstatyminiai aktai
+Apatinėje dalyje galima atskirai pažymėti:
+
+Papildomi teisės šaltiniai
+PAGRINDINIAI TEISĖS ŠALTINIAI
+5 skaidrė. Lietuvos Respublikos Konstitucija
+Lietuvos Respublikos Konstitucija
+
+Priimta 1992 m. spalio 25 d.
+Priimta tautos referendumu.
+Galima pridėti Konstitucijos nuotrauką.
+
+6 skaidrė. Konstituciniai įstatymai
+Konstituciniai įstatymai
+
+Jais yra keičiama arba papildoma Lietuvos Respublikos Konstitucija.
+Tai daroma ypatinga tvarka.
+7 skaidrė. Paprastieji įstatymai
+Paprastieji įstatymai
+
+Juos priima Lietuvos Respublikos Seimas.
+Įstatymai negali prieštarauti Lietuvos Respublikos Konstitucijai.
+8 skaidrė. Poįstatyminiai aktai
+Poįstatyminiai aktai
+
+Tai norminiai aktai.
+Jie konkretizuoja įstatymus.
+Jie lengvina įstatymų įgyvendinimą.
+9 skaidrė. Poįstatyminių aktų rūšys
+Poįstatyminiai aktai:
+
+Lietuvos Respublikos Vyriausybės nutarimai;
+Seimo nutarimai;
+Respublikos Prezidento dekretai;
+Konstitucinio Teismo teisės aktai;
+ministerijų įsakymai;
+vietos savivaldos institucijų leidžiami teisės aktai.
+10 skaidrė. Tarptautinės sutartys
+Tarptautinės sutartys
+
+Ypatingą vietą pagrindinių teisės šaltinių hierarchijoje užima tarptautinės sutartys.
+
+Jos turi mažesnę teisinę galią negu Lietuvos Respublikos Konstitucija.
+Jos turi aukštesnę juridinę galią už paprastuosius įstatymus tam tikrais atvejais.
+11 skaidrė. Tarptautinių sutarčių reikšmė
+Lietuva laikosi nuostatos, kad esant nacionalinio įstatymo ir tarptautinės sutarties prieštaravimams (kolizijai), taikomos tarptautinių sutarčių nuostatos.
+Tai taikoma tada, kai įstatymuose numatytos skirtingos nuostatos negu tarptautinėse sutartyse.
+PAPILDOMI TEISĖS ŠALTINIAI
+12 skaidrė. Papildomi teisės šaltiniai
+Papildomi teisės šaltiniai:
+
+Teisinis paprotys;
+Teismo precedentas;
+Teisės doktrina;
+Teisės principai.
+13 skaidrė. Teisinis paprotys ir teismo precedentas
+Teisinis paprotys
+Istoriškai du ar tris kartus pasikartojęs visuotinai priimtas elgesys.
+Valstybei tampa privaloma elgesio taisykle.
+Papročiai nėra įtvirtinti kaip įstatymai.
+Teismo precedentas
+Teismo sprendimas konkrečioje byloje.
+Tampa visuotinai privalomas sprendžiant analogines bylas.
+Žemesnės instancijos teismams privalomi aukštesnės instancijos teismų sprendimai.
+14 skaidrė. Teisės doktrina ir teisės principai
+Teisės doktrina
+Teisininkų nuomonės.
+Teisininkų mintys.
+Teisės aktų komentarai.
+Išsakomi teisiniuose leidiniuose ir mokslo darbuose.
+Jais galima remtis kaip teisės šaltiniu.
+Teisės principai
+Lygiateisiškumo principas.
+Teisingumo principas.
+Žmogaus teisių principai.
+Sąžiningumo principas.
+Įtvirtinti įstatymuose.
+15 skaidrė. Išvados
+Čia siūlau neperrašyti teorijos, o trumpai apibendrinti:
+
+Teisės šaltiniai yra teisės normų išraiškos forma.
+Jie skirstomi į pagrindinius ir papildomus.
+Teisės šaltiniai turi nevienodą teisinę galią.
+Dėl to egzistuoja teisės šaltinių hierarchija.
+16 skaidrė. Klausimai
+Ačiū už dėmesį!
+
+Klausimai?
+
+Manau, kad 16 skaidrių variantas šiai temai yra optimalus: informacija neišmėtyta per daug, bet ir nesugrūsta į kelias dideles skaidres. Tokia struktūra dažniausiai užtenka maždaug 8-12 minučių pristatymui.
